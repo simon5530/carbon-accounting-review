@@ -15,14 +15,14 @@ Local Git is the development source of truth. GitHub mirrors reviewed commits; C
 | Local Git / GitHub main | Current development, possibly containing changes labelled Unreleased |
 | Git tag v1.1.0 | Reconstructed source snapshot verified against the already published ClawHub 1.1.0; not its original publishing commit |
 | Git tag v1.1.1 | Approved patch source at6bae987;18maintained files |
-| ClawHub 1.1.1 | Upload accepted; platform checks pending as of2026-11-29; not yet verified public |
-| ClawHub 1.1.0 | Last verified public baseline while1.1.1 checks are pending |
+| ClawHub 1.1.1 | Public latest verified on 2026-11-29; all 18 maintained file SHA-256 values match v1.1.1 |
+| ClawHub 1.1.0 | Previous verified public baseline |
 
 GitHub main and the latest registry release need not be identical between releases. At release time, compare the **same version, Git commit, file list and SHA-256 values**. Registry-generated skill-card.md is not maintained source.
 
 ## Current release status (2026-11-29)
 
-Approved1.1.1 source includes jurisdiction/reporting refinements and a mandatory current-official-source gate for legal/standards-status conclusions, including relevant court records. Frozen legal timetables were removed from live guidance; historical examples remain regression fixtures only. GitHub source and annotated v1.1.1 tag were pushed. ClawHub accepted the18-file upload once (fingerprint3d555f85891e79c2c5801543dfb961ddc5a652ec972ec8b7d73240277b70121b); its clawscan/trufflehog checks are pending, so public availability and remote byte identity are not yet verified. Do not republish while pending.20repository/static-regression tests pass; these do not prove a host/model actually browses or interprets law correctly. No new model/scenario validation or installed-host update is implied; accepted upload is not completed public publication.
+Approved 1.1.1 source includes jurisdiction/reporting refinements and a mandatory current-official-source gate for legal/standards-status conclusions, including relevant court records. Frozen legal timetables were removed from live guidance; historical examples remain regression fixtures only. GitHub source and annotated v1.1.1 tag were pushed. On 2026-11-29, ClawHub publicly reports latest=1.1.1 and moderation verdict clean. Named-version verification confirms the owner, version and all 18 maintained file SHA-256 values exactly match immutable source commit 6bae98764a84cd198f5c6833e38e61f3a10c4e90 at v1.1.1; see the [verification receipt](release-manifests/1.1.1.json). The upload was accepted once; no republishing was performed. 20 repository/static-regression tests pass; these do not prove a host/model actually browses or interprets law correctly. No new model/scenario validation or installed-host update is implied; prior behavioral validation remains **PARTIAL**.
 
 ## What the skill does
 

@@ -14,13 +14,15 @@ Local Git is the development source of truth. GitHub mirrors reviewed commits; C
 |---|---|
 | Local Git / GitHub main | Current development, possibly containing changes labelled Unreleased |
 | Git tag v1.1.0 | Reconstructed source snapshot verified against the already published ClawHub 1.1.0; not its original publishing commit |
-| ClawHub 1.1.0 | Current published baseline, 18 maintained source files |
+| Git tag v1.1.1 | Approved patch source at6bae987;18maintained files |
+| ClawHub 1.1.1 | Upload accepted; platform checks pending as of2026-11-29; not yet verified public |
+| ClawHub 1.1.0 | Last verified public baseline while1.1.1 checks are pending |
 
 GitHub main and the latest registry release need not be identical between releases. At release time, compare the **same version, Git commit, file list and SHA-256 values**. Registry-generated skill-card.md is not maintained source.
 
-## Current development status (2026-11-29 release candidate)
+## Current release status (2026-11-29)
 
-Local1.1.1 release candidate includes jurisdiction/reporting refinements and a mandatory current-official-source gate for legal/standards-status conclusions, including relevant court records. Frozen legal timetables were removed from live guidance; historical examples remain regression fixtures only. GitHub/ClawHub remain at their prior published states until the reviewed candidate is approved and deliberately synchronized.20repository/static-regression tests pass; these do not prove a host/model actually browses or interprets law correctly. No new model/scenario validation, installed-host update or registry publication is implied.
+Approved1.1.1 source includes jurisdiction/reporting refinements and a mandatory current-official-source gate for legal/standards-status conclusions, including relevant court records. Frozen legal timetables were removed from live guidance; historical examples remain regression fixtures only. GitHub source and annotated v1.1.1 tag were pushed. ClawHub accepted the18-file upload once (fingerprint3d555f85891e79c2c5801543dfb961ddc5a652ec972ec8b7d73240277b70121b); its clawscan/trufflehog checks are pending, so public availability and remote byte identity are not yet verified. Do not republish while pending.20repository/static-regression tests pass; these do not prove a host/model actually browses or interprets law correctly. No new model/scenario validation or installed-host update is implied; accepted upload is not completed public publication.
 
 ## What the skill does
 

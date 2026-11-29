@@ -37,12 +37,17 @@ Only use ISSUE for an observed inconsistent claim/control or stated noncomplianc
 - **High-risk transparency/oversight —13/14:** when the intended use actually meets the high-risk classification and the relevant provisions apply, evaluate whether instructions, capabilities/limits, output interpretation, logs and competent human intervention/override are supported. Carbon software or corporate valuation is NOT automatically high risk; an actual AnnexIII/AnnexI use must be established. Do not omit a genuinely high-risk employment/credit/safety function hidden inside another product.
 - **Decision explanation —86:** assess its exact conditions: a decision based on an AnnexIII high-risk system (excluding point2), legal/similarly significant effects and adverse health/safety/fundamental-rights impact, plus statutory limits/overlap. It concerns the AI role and main decision elements, not every AI output or compulsory publication of source code. GDPR personal-data automated-decision rights are a separate branch; do not treat them as a universal corporate decision right.
 
-## 3. Check applicable law, not stale dates
-Source check2026-11-22: Regulation(EU)2024/1689 is enacted, not a draft. Regulation(EU)2026/1744 of8July2026 was published24July and entered into force27July2026. Inspect the original acts; the consolidated text is a documentation aid, not the authentic legal act.
-- Article50 generally applies from2August2026.
-- Amended111(4): systems placed on the market BEFORE2August2026 have until2December2026 for50(2) only. Do not defer all notices/publication duties.
-- Amended113(c): ChapterIII sections1–3 (except6(5)) apply2December2027 for AnnexIII/6(2), and2August2028 for AnnexI/6(1). Distinguish future-readiness advice from a current violation. Other chapters and GDPR have their own dates; do not infer every explanation right was postponed.
-- A voluntary transparency Code can help demonstrate compliance under the amended50(7)/56(6) framework. Do not turn adherence, an icon, a SHAP plot or a checklist into blanket legal conformity or assurance. Recheck current official sources for each deployment; freeze dates/status in the report.
+## 3. Retrieve current official law and relevant judgments
+
+Before applying the duty summaries above, inspect current official sources and the provisions applicable to the engagement's period. These summaries are issue-discovery prompts, not a frozen legal determination. Do not reuse a release-date timetable as current law.
+
+- Use EUR-Lex authentic original acts and amending acts; inspect in-force/application dates, transitional provisions, corrigenda and any applicable subsequent amendments. A consolidated text helps navigation but is not the authentic legal act. Confirm the actual identifier and status before relying on any link; a stale/broken URL is not evidence.
+- Derive Article50 and high-risk/other application dates from the inspected current provisions, including relevant Articles111/113 and amendments. Record the exact article, system placement/use dates and which obligation a transition covers; never extend one duty's transition to all duties.
+- Where judicial interpretation is material to the question, inspect CURIA/EUR-Lex case records and relevant judgment paragraphs. Identify case number/ECLI, court/date, judgment/order/opinion, procedural status and available subsequent treatment. Distinguish Advocate General opinions and Commission guidance from court holdings. Search within scope, not an automatic worldwide litigation survey.
+- Commission FAQs/guidelines/codes may aid interpretation, but verify their date, legal status and any claimed presumption against the inspected authentic law. Do not assert either that a code conclusively establishes conformity or that it can never have a legal evidentiary effect without checking the applicable provision.
+- If current sources cannot be accessed or an interpretation cannot be verified, mark the specific legal check NOT ASSESSABLE and preserve the missing evidence/as-of date. Continue independently authorized GHG checks; never claim a live lookup occurred merely because this skill says to do it.
+
+Historical synthetic scenarios retain their supplied dates/assumptions for regression testing; they are not statements of current law. Resolve a real engagement using inspected official evidence, not expected-findings files or package prose.
 
 ## 4. Require three kinds of evidence
 1. **Calculation/source evidence:** authorized inputs, factor/version/year/geography/unit/GWP/allocation, conversions, reproducible arithmetic, excluded/missing sources and revisions. Preserve the core carbon-review rules.
@@ -55,7 +60,7 @@ A deterministic carbon calculation can be reproducible while an AI narrative is 
 
 **Fail closed on legal conclusions.** Synthetic model trials exposed role/date mistakes; do not use an unverified model answer as a legal determination. If a role, date, exception or source interpretation cannot be checked against the inspected authority, mark that legal check NOT ASSESSABLE and require primary-source/professional review. Continue authorized carbon-method checks separately; do not confuse permission to calculate, ability to finish a bounded review, and readiness to publish the resulting report. An unsupported ISO/assurance claim remains a carbon-review ISSUE even when no AI legal duty is established. “No trigger established for these named checks” does not mean “no AI Act/GDPR/other duties exist”.
 
-The amended2026/1744recital41 expressly says the relevant Codes do not grant a presumption of conformity; no Code signature supplies conclusive compliance evidence.
+A Code signature alone is not conclusive evidence of compliance; assess any legal effect only against the current inspected official provision.
 
 Use the [AI governance addendum](../templates/ai-governance-addendum.md) with the ordinary report. Offer the ordinary report's optional AI-assistance statement where relevant: distinguish AI functions, actual human-review status/scope and internal versus external audience. Unknown participation/review facts stay unknown; an AI reviewing its own output is not human review. Do not convert this editorial transparency option into a claim that every report legally requires an AI label. Name each assessed duty/exception, role, effective date, observed evidence, remaining uncertainty and action. Do not fill unknown facts with a compliance statement. A draft that lacks substantive review must not be described as approved; a required source/consent/privacy boundary is a real blocker. Do not publish, transmit private evidence, install monitoring, alter tools or claim instrumented runtime enforcement merely because this branch recommends a control.
 
@@ -64,8 +69,8 @@ Use the [AI governance addendum](../templates/ai-governance-addendum.md) with th
 
 ## Primary sources
 - Authentic original AI Act: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng
-- Authentic2026amendment: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
-- Consolidated documentation27July2026: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727
+- Current amendments/consolidation and status: discover from the original act record on https://eur-lex.europa.eu/ ; do not hardcode a purported latest amendment or consolidation date.
+- Official EU court records and judgments: https://curia.europa.eu/ and the relevant case-law records on https://eur-lex.europa.eu/ .
 - Commission Article50 FAQ: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
 - Commission transparency guidelines: https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations
 - GDPR authoritative text: https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng

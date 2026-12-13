@@ -20,9 +20,9 @@ Local Git is the development source of truth. GitHub mirrors reviewed commits; C
 
 GitHub main and the latest registry release need not be identical between releases. At release time, compare the **same version, Git commit, file list and SHA-256 values**. Registry-generated skill-card.md is not maintained source.
 
-## Current release status (2026-11-29)
+## Current release status (2026-12-13)
 
-Approved 1.1.1 source includes jurisdiction/reporting refinements and a mandatory current-official-source gate for legal/standards-status conclusions, including relevant court records. Frozen legal timetables were removed from live guidance; historical examples remain regression fixtures only. GitHub source and annotated v1.1.1 tag were pushed. On 2026-11-29, ClawHub publicly reports latest=1.1.1 and moderation verdict clean. Named-version verification confirms the owner, version and all 18 maintained file SHA-256 values exactly match immutable source commit 6bae98764a84cd198f5c6833e38e61f3a10c4e90 at v1.1.1; see the [verification receipt](release-manifests/1.1.1.json). The upload was accepted once; no republishing was performed. 20 repository/static-regression tests pass; these do not prove a host/model actually browses or interprets law correctly. No new model/scenario validation or installed-host update is implied; prior behavioral validation remains **PARTIAL**.
+Version 1.1.2 is prepared for explicit publication with a conditional Taiwan authority/program branch, official PCF and organizational-inventory sources, and sixteen synthetic expected-review cases. See the [Taiwan source comparison and limitations](docs/TAIWAN_REVIEW_1.1.2.md). Thirty repository/static-regression tests pass; these do not prove model behavior or legal conformity. The package contains 20 declared text files. GitHub source/tag and ClawHub public availability/content identity are verified separately after publication; preparation alone is not a publication receipt. Previous 1.1.1 remains the last recorded verified registry release until the 1.1.2 receipt is committed.
 
 ## What the skill does
 
@@ -30,6 +30,7 @@ Approved 1.1.1 source includes jurisdiction/reporting refinements and a mandator
 - Separate location-based / market-based Scope 2 and arithmetic / contractual eligibility.
 - Produce findings with source locators, missing evidence and professional-review limits.
 - Optionally triage AI transparency questions by jurisdiction, role, use and date.
+- For Taiwan engagements, distinguish organizational reporting, product-label/PCR approval and coefficient use/database admission with the appropriate current official sources.
 
 It is not a carbon calculator, emissions-factor database, audit opinion, legal opinion, certification or production-validated compliance classifier. Small synthetic examples are not accuracy benchmarks. Prior bounded model trials remain **PARTIAL**; this Git migration does not add behavioral validation.
 
@@ -53,7 +54,7 @@ make sync validates and pushes an already committed, clean main branch. It does 
 
 ## Publish a version deliberately
 
-Follow [RELEASING.md](docs/RELEASING.md): update version and changelog, review/test, commit/tag, build an immutable 18-file package, publish manually on ClawHub, then verify registry bytes against that Git tag. New GitHub commits alone never publish a ClawHub version.
+Follow [RELEASING.md](docs/RELEASING.md): update version and changelog, review/test, commit/tag, build an immutable allowlisted package (20 files in 1.1.2), publish manually on ClawHub, then verify registry bytes against that Git tag. New GitHub commits alone never publish a ClawHub version.
 
 See [release baseline](release-manifests/1.1.0.json), [validation scope](docs/VALIDATION.md), and [repository security policy](SECURITY.md).
 

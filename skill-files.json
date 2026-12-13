@@ -11,10 +11,12 @@
   "examples/expected-findings.md",
   "examples/inventory.json",
   "examples/negative-cases.json",
+  "examples/taiwan-cases.json",
   "references/ai-governance.md",
   "references/method-review.md",
   "references/public-disclosures.md",
   "references/sources.md",
+  "references/taiwan.md",
   "templates/ai-governance-addendum.md",
   "templates/review-report.md"
 ]

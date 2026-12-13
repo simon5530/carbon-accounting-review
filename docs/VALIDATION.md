@@ -6,4 +6,6 @@ These checks are deterministic packaging/release-engineering checks. They do not
 
 GitHub Actions runs only repository checks with read-only contents permission. The workflow has no registry secret and no publication step. A configured workflow is not evidence of a successful hosted run; inspect its actual run result.
 
+Version 1.1.2 adds sixteen synthetic Taiwan expected-review specifications and ten static guidance/fixture regression tests. These checks do not run a model, choose a real product PCR, recalculate a production DQR or establish Taiwan compliance. The source-review record documents full supplied-SOP page coverage and the unresolved official-PDF binary-identity limit.
+
 The bundle has no third-party runtime dependencies. Maintainer tools use Python's standard library and the separately installed ClawHub CLI for read-only registry inspection. The repository retains the existing MIT-0 license. Scanner results are recorded separately and are never called a universal security certificate.

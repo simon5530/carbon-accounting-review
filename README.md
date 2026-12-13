@@ -15,14 +15,20 @@ Local Git is the development source of truth. GitHub mirrors reviewed commits; C
 | Local Git / GitHub main | Current development, possibly containing changes labelled Unreleased |
 | Git tag v1.1.0 | Reconstructed source snapshot verified against the already published ClawHub 1.1.0; not its original publishing commit |
 | Git tag v1.1.1 | Approved patch source at6bae987;18maintained files |
-| ClawHub 1.1.1 | Public latest verified on 2026-11-29; all 18 maintained file SHA-256 values match v1.1.1 |
+| Git tag v1.1.2 | Reviewed Taiwan branch source at832c200;20 maintained text files |
+| ClawHub 1.1.2 | Public latest verified on 2026-12-13; all 20 maintained SHA-256 values match v1.1.2; display-name formatting mismatch recorded |
+| ClawHub 1.1.1 | Previous release verified on 2026-11-29; all 18 maintained file SHA-256 values match v1.1.1 |
 | ClawHub 1.1.0 | Previous verified public baseline |
 
 GitHub main and the latest registry release need not be identical between releases. At release time, compare the **same version, Git commit, file list and SHA-256 values**. Registry-generated skill-card.md is not maintained source.
 
 ## Current release status (2026-12-13)
 
-Version 1.1.2 is prepared for explicit publication with a conditional Taiwan authority/program branch, official PCF and organizational-inventory sources, and sixteen synthetic expected-review cases. See the [Taiwan source comparison and limitations](docs/TAIWAN_REVIEW_1.1.2.md). Thirty repository/static-regression tests pass; these do not prove model behavior or legal conformity. The package contains 20 declared text files. GitHub source/tag and ClawHub public availability/content identity are verified separately after publication; preparation alone is not a publication receipt. Previous 1.1.1 remains the last recorded verified registry release until the 1.1.2 receipt is committed.
+Version 1.1.2 is public on ClawHub with latest=1.1.2. All 20 maintained file SHA-256 values match immutable source commit 832c200c51fa8e3473fffd9701b0ab56cc91c0f1 at annotated tag v1.1.2; see the [verification receipt](release-manifests/1.1.2.json). GitHub source/tag were pushed, and [hosted CI](https://github.com/simon5530/carbon-accounting-review/actions/runs/49123555075) succeeded. One registry submission was made; pending processing was not treated as publication.
+
+The release adds conditional Taiwan authority/program routing and sixteen synthetic expected-review cases. See the [source comparison and limitations](docs/TAIWAN_REVIEW_1.1.2.md). Thirty repository/static-regression tests pass; these are not model trials, legal conformity or security certification.
+
+**Display-name limitation:** the CLI explicitly requested Carbon Accounting Review, but the public registry saved carbon-accounting-review. The version suffix is removed, but the requested human-readable formatting is not achieved. Cause is unverified; no additional version or unsupported name mutation was attempted. The slug, URL and prior release history remain unchanged.
 
 ## What the skill does
 

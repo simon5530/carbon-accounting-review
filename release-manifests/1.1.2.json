@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "slug": "carbon-accounting-review",
+  "owner": "simon5530",
+  "version": "1.1.2",
+  "gitCommit": "832c200c51fa8e3473fffd9701b0ab56cc91c0f1",
+  "sourcePath": "skill/carbon-accounting-review",
+  "workingTree": false,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size": 3653,
+      "sha256": "e521f1495534bab1f13755fd1d4fd433c460c22a7148f02bb331b9c313d7d9b6"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "size": 3377,
+      "sha256": "42c54650192bec7c890ba9c568131ebb42b4a20efc5db1e78d3e3af8c1050d27"
+    },
+    {
+      "path": "LICENSE",
+      "size": 906,
+      "sha256": "423b70b92436f59e45f1c86ba26e548356480df24ed7a062480e643526b2abc2"
+    },
+    {
+      "path": "README.md",
+      "size": 7029,
+      "sha256": "4e1e05753a6eff4ef2a6721db818b8623e08ddc490cfa7f0ec3c567adc51d889"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 2958,
+      "sha256": "016d88e9ef51de19885150841628aee550c968568dda81313c0780f1be0fade1"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 9209,
+      "sha256": "db881cd05f911db91c1706f700c0c6ad067ffebd612e7f483610b6116527f411"
+    },
+    {
+      "path": "examples/README.md",
+      "size": 1799,
+      "sha256": "b4c714e2de581687e8c2c65786ba73b471570efd0834a390f1f483948d7a9d95"
+    },
+    {
+      "path": "examples/ai-governance-cases.json",
+      "size": 5743,
+      "sha256": "2eb52725ee255bfb75a9b222b008738d56d3b7c2e0a2bfffc52ebd5ef5936647"
+    },
+    {
+      "path": "examples/disclosure.json",
+      "size": 521,
+      "sha256": "7d01ee97b0ba60fb7f37744d7a193cccddd9deefe45fca45e4bf9f41bf000d81"
+    },
+    {
+      "path": "examples/expected-findings.md",
+      "size": 2422,
+      "sha256": "f33780d53c93f7fcee78ad4efaa612c4acb718d7c6d8449572a6e7e2121f233e"
+    },
+    {
+      "path": "examples/inventory.json",
+      "size": 2317,
+      "sha256": "1809eed42ece071adb70c814cf654ec4637f501106fa8e800501e2f9e8252118"
+    },
+    {
+      "path": "examples/negative-cases.json",
+      "size": 1456,
+      "sha256": "9bc497a6379ebba3dfb7947b29b38b1c76606e6589ef9905a1ad88e995e9e417"
+    },
+    {
+      "path": "examples/taiwan-cases.json",
+      "size": 5891,
+      "sha256": "137b74eadd65f673e3ef64d55483a61fc431f3c89bdeba886b1fa70cec3c3fe9"
+    },
+    {
+      "path": "references/ai-governance.md",
+      "size": 14086,
+      "sha256": "58a4cd8b6518a0be4cb9b6ae7bb256692afd26afa5df293541b5d174dfa70f4f"
+    },
+    {
+      "path": "references/method-review.md",
+      "size": 2107,
+      "sha256": "f9a7037235716dd5836337a8300528f2d6f7136f6112a8676108faf21bb44f1e"
+    },
+    {
+      "path": "references/public-disclosures.md",
+      "size": 1725,
+      "sha256": "795110a54b260b214ea84e1e001fe44ff0a4d456dcf8fa2e75e0d424ffe1d7f0"
+    },
+    {
+      "path": "references/sources.md",
+      "size": 4996,
+      "sha256": "267236f96a70d3b32b3d409b8a676a03f18028d971d674818e4d06ed8b9c09b8"
+    },
+    {
+      "path": "references/taiwan.md",
+      "size": 14007,
+      "sha256": "aa1b2ce43828796495ff07c92e8d966f0f9e9d92f934a0cd1df4589f67f665c2"
+    },
+    {
+      "path": "templates/ai-governance-addendum.md",
+      "size": 1902,
+      "sha256": "f2c65da87c0c2b542314167ec06a31eb77fbcc1bba70dbc8a0a76908f05995b1"
+    },
+    {
+      "path": "templates/review-report.md",
+      "size": 4184,
+      "sha256": "c58865a8b0c57290d411d81a9400268eec4845adca18eb4f187b469873eaf259"
+    }
+  ],
+  "registryVerified": true,
+  "verifiedAt": "2026-12-13T15:01:57.173081+00:00",
+  "registryGeneratedExcluded": [],
+  "validationBoundary": "Exact published content identity only; not behavioral accuracy or security certification",
+  "requestedDisplayName": "Carbon Accounting Review",
+  "registryDisplayName": "carbon-accounting-review",
+  "displayNameMatched": false,
+  "displayNameLimitation": "CLI explicitly forwarded the requested displayName; public registry preserved the slug as displayName. Version suffix is gone but requested human-readable name is not achieved. No additional release or unsupported mutation attempted.",
+  "latestTagVerified": "1.1.2",
+  "versionsObserved": [
+    "1.1.2",
+    "1.1.1",
+    "1.1.0",
+    "1.0.0"
+  ],
+  "hostedCI": {
+    "sourceCommit": "832c200c51fa8e3473fffd9701b0ab56cc91c0f1",
+    "conclusion": "success",
+    "url": "https://github.com/simon5530/carbon-accounting-review/actions/runs/49123555075"
+  },
+  "publicationSubmissions": 1
+}

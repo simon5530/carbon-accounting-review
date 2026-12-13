@@ -34,3 +34,11 @@ Repository checks and Taiwan regression tests validate static wording, links, fi
 - Expanded registration guidance: https://ghgregistry.moenv.gov.tw/epa_ghg/GuideAndCalculation/GuideAndCalculation_02.aspx
 
 Per-engagement current-source and historical-period checks remain mandatory; these release observations are not an evergreen status database.
+
+## Publication readback
+
+GitHub source 832c200c51fa8e3473fffd9701b0ab56cc91c0f1 and annotated v1.1.2 tag were pushed. Hosted CI run49123555075 succeeded. ClawHub accepted one submission and later made1.1.2 public; latest tag and all20 source-file SHA-256 values were verified on2026-12-13. Four-version history remains. See the [release receipt](../release-manifests/1.1.2.json). The receipt commit is separate from the immutable release source.
+
+Requested displayName was Carbon Accounting Review, explicitly forwarded by CLI and echoed in dry-run/submission output; anonymous public API instead reports carbon-accounting-review. The version suffix is gone but desired formatting remains unresolved. No new release, slug rename or unsupported mutation was used to hide this mismatch.
+
+Platform aggregate moderation reports clean/benign. Its constituent Skillspector scan separately reports seven suspicious documentation-pattern alerts and DO_NOT_INSTALL, while the contextual LLM verdict considers those expected for the purpose. These conflicting scanner outputs are not independent security certification, and exact content verification does not resolve every security risk.

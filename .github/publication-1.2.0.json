@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "status": "PUBLISHED_VERIFIED",
+  "owner": "simon5530",
+  "slug": "carbon-accounting-review",
+  "version": "1.2.0",
+  "license": "MIT-0",
+  "sourceRepository": "https://github.com/simon5530/carbon-accounting-review",
+  "sourceCommit": "3d903e3c4d6783e31fd19d8c6511f0202d01b3f7",
+  "sourceRef": "v1.2.0",
+  "sourcePath": "skill/carbon-accounting-review",
+  "verifiedMaintainedFiles": 21,
+  "registrySizesAndSha256MatchApprovedPackage": true,
+  "githubArchiveBytesMatchApprovedPackage": true,
+  "latest": "1.2.0",
+  "displayName": "carbon-accounting-review",
+  "githubActions": [
+    {
+      "runId": 50563191552,
+      "url": "https://github.com/simon5530/carbon-accounting-review/actions/runs/50563191552",
+      "conclusion": "success"
+    }
+  ],
+  "scan": {
+    "aggregateDecision": "pass",
+    "aggregateSecurityStatus": "clean",
+    "aggregateVerdict": "benign",
+    "confidence": "high",
+    "skillspector": {
+      "status": "suspicious",
+      "severity": "MEDIUM",
+      "recommendation": "CAUTION",
+      "score": 47,
+      "issueCount": 5
+    }
+  },
+  "scanQualifications": "Pattern matches include negated safeguards, formatting rules and license language; no zero-warning, independent security or all-model guarantee.",
+  "registryProvenance": {
+    "source": "unavailable",
+    "reason": "No server-resolved GitHub import provenance is stored for this version."
+  },
+  "registrySignature": {
+    "status": "unsigned"
+  },
+  "limitations": "Byte identity and scanner decisions are not model accuracy, legal compliance or independent security certification. No runtime installation performed.",
+  "verifiedAt": "2026-12-20T01:17:50.165275+00:00"
+}

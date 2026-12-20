@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "carbon-accounting-review",
+  "owner": "simon5530",
+  "version": "1.2.0",
+  "gitCommit": "3d903e3c4d6783e31fd19d8c6511f0202d01b3f7",
+  "sourcePath": "skill/carbon-accounting-review",
+  "workingTree": false,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size": 4307,
+      "sha256": "9c509190f6f28fcc181f0339f44db55dd7348447e2eb4f65a76532bb9683daaf"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "size": 1770,
+      "sha256": "c74a67ac347ab6bdb0f23ac3df8692f83bf66e757b11a8b2a2de80ca206061ca"
+    },
+    {
+      "path": "LICENSE",
+      "size": 906,
+      "sha256": "423b70b92436f59e45f1c86ba26e548356480df24ed7a062480e643526b2abc2"
+    },
+    {
+      "path": "README.md",
+      "size": 3415,
+      "sha256": "7ffe7a12af04f9dd9ab623796e57186b302c9bfa8c344c74804c9d2e98256f3b"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 2958,
+      "sha256": "016d88e9ef51de19885150841628aee550c968568dda81313c0780f1be0fade1"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 4573,
+      "sha256": "78841833a98b7187933a94631755c65cad38a1ea1b59b3e652e05eb3256213ee"
+    },
+    {
+      "path": "examples/README.md",
+      "size": 1799,
+      "sha256": "b4c714e2de581687e8c2c65786ba73b471570efd0834a390f1f483948d7a9d95"
+    },
+    {
+      "path": "examples/ai-governance-cases.json",
+      "size": 5743,
+      "sha256": "2eb52725ee255bfb75a9b222b008738d56d3b7c2e0a2bfffc52ebd5ef5936647"
+    },
+    {
+      "path": "examples/disclosure.json",
+      "size": 521,
+      "sha256": "7d01ee97b0ba60fb7f37744d7a193cccddd9deefe45fca45e4bf9f41bf000d81"
+    },
+    {
+      "path": "examples/expected-findings.md",
+      "size": 2422,
+      "sha256": "f33780d53c93f7fcee78ad4efaa612c4acb718d7c6d8449572a6e7e2121f233e"
+    },
+    {
+      "path": "examples/inventory.json",
+      "size": 2317,
+      "sha256": "1809eed42ece071adb70c814cf654ec4637f501106fa8e800501e2f9e8252118"
+    },
+    {
+      "path": "examples/negative-cases.json",
+      "size": 1456,
+      "sha256": "9bc497a6379ebba3dfb7947b29b38b1c76606e6589ef9905a1ad88e995e9e417"
+    },
+    {
+      "path": "examples/taiwan-cases.json",
+      "size": 5891,
+      "sha256": "137b74eadd65f673e3ef64d55483a61fc431f3c89bdeba886b1fa70cec3c3fe9"
+    },
+    {
+      "path": "references/ai-governance.md",
+      "size": 14086,
+      "sha256": "58a4cd8b6518a0be4cb9b6ae7bb256692afd26afa5df293541b5d174dfa70f4f"
+    },
+    {
+      "path": "references/invariants.md",
+      "size": 6560,
+      "sha256": "5d813d65052ec642d619ac15b88f1d93da712e45f8295e8553eb5236ee7e53cc"
+    },
+    {
+      "path": "references/method-review.md",
+      "size": 2107,
+      "sha256": "f9a7037235716dd5836337a8300528f2d6f7136f6112a8676108faf21bb44f1e"
+    },
+    {
+      "path": "references/public-disclosures.md",
+      "size": 1725,
+      "sha256": "795110a54b260b214ea84e1e001fe44ff0a4d456dcf8fa2e75e0d424ffe1d7f0"
+    },
+    {
+      "path": "references/sources.md",
+      "size": 4996,
+      "sha256": "267236f96a70d3b32b3d409b8a676a03f18028d971d674818e4d06ed8b9c09b8"
+    },
+    {
+      "path": "references/taiwan.md",
+      "size": 14007,
+      "sha256": "aa1b2ce43828796495ff07c92e8d966f0f9e9d92f934a0cd1df4589f67f665c2"
+    },
+    {
+      "path": "templates/ai-governance-addendum.md",
+      "size": 1902,
+      "sha256": "f2c65da87c0c2b542314167ec06a31eb77fbcc1bba70dbc8a0a76908f05995b1"
+    },
+    {
+      "path": "templates/review-report.md",
+      "size": 4184,
+      "sha256": "c58865a8b0c57290d411d81a9400268eec4845adca18eb4f187b469873eaf259"
+    }
+  ],
+  "registryVerified": true,
+  "verifiedAt": "2026-12-20T01:17:15.941660+00:00",
+  "registryGeneratedExcluded": [],
+  "validationBoundary": "Exact published content identity only; not behavioral accuracy or security certification"
+}

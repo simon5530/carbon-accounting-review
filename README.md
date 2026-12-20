@@ -16,19 +16,23 @@ Local Git is the development source of truth. GitHub mirrors reviewed commits; C
 | Git tag v1.1.0 | Reconstructed source snapshot verified against the already published ClawHub 1.1.0; not its original publishing commit |
 | Git tag v1.1.1 | Approved patch source at6bae987;18maintained files |
 | Git tag v1.1.2 | Reviewed Taiwan branch source at832c200;20 maintained text files |
+| Git tag v1.2.0 | Approved concise/invariant-contract source at3d903e3;21 maintained text files |
+| ClawHub 1.2.0 | Current latest verified on2026-12-20;21 maintained file sizes/SHA-256 match v1.2.0 and GitHub archive |
 | ClawHub 1.1.2 | Public latest verified on 2026-12-13; all 20 maintained SHA-256 values match v1.1.2; display-name formatting mismatch recorded |
 | ClawHub 1.1.1 | Previous release verified on 2026-11-29; all 18 maintained file SHA-256 values match v1.1.1 |
 | ClawHub 1.1.0 | Previous verified public baseline |
 
 GitHub main and the latest registry release need not be identical between releases. At release time, compare the **same version, Git commit, file list and SHA-256 values**. Registry-generated skill-card.md is not maintained source.
 
-## Prepared candidate 1.2.0 (2026-12-20)
+## Current verified release1.2.0 (2026-12-20)
 
-Local source prepares a shorter entrypoint, deduplicated documentation and14 explicit invariant/counterexample contracts; see [candidate review and exact limits](docs/REVIEW_1.2.0.md). This is not a publication receipt. Existing ClawHub latest remains1.1.2 until a separately approved release and exact byte verification. Run make check, make test and python3 tools/content_metrics.py. The maintained candidate has21 text files; no new executable enters the skill package.
+ClawHub latest is1.2.0. All21 maintained file sizes/SHA-256 match approved source3d903e3 at v1.2.0 and the independently downloaded GitHub archive. [Release byte receipt](release-manifests/1.2.0.json) and [publication/scan qualifications](.github/publication-1.2.0.json) record the exact identity; [hosted source CI](https://github.com/simon5530/carbon-accounting-review/actions/runs/50563191552) succeeded. The tag remains the package source commit, not this later administrative receipt commit.
 
-## Last verified public release (2026-12-13)
+The entrypoint is50.34% shorter and14 invariant/counterexample contracts are explicit; see [review and exact limits](docs/REVIEW_1.2.0.md). All43 repository tests pass; no runtime speedup, new model trial or exhaustive formal verification is claimed. No executable was added to the skill. Aggregate ClawHub verification passes/benign, but Skillspector retains5 findings (MEDIUM/CAUTION), including matches to negated safeguards and license/formatting language. No server-resolved GitHub provenance is stored; registry status is unsigned. The existing display-name formatting limitation persists. No duplicate upload or runtime installation occurred.
 
-Version 1.1.2 is public on ClawHub with latest=1.1.2. All 20 maintained file SHA-256 values match immutable source commit 832c200c51fa8e3473fffd9701b0ab56cc91c0f1 at annotated tag v1.1.2; see the [verification receipt](release-manifests/1.1.2.json). GitHub source/tag were pushed, and [hosted CI](https://github.com/simon5530/carbon-accounting-review/actions/runs/49123555075) succeeded. One registry submission was made; pending processing was not treated as publication.
+## Historical1.1.2 verification (2026-12-13)
+
+At the2026-12-13 check, version1.1.2 was public and latest on ClawHub. All 20 maintained file SHA-256 values match immutable source commit 832c200c51fa8e3473fffd9701b0ab56cc91c0f1 at annotated tag v1.1.2; see the [verification receipt](release-manifests/1.1.2.json). GitHub source/tag were pushed, and [hosted CI](https://github.com/simon5530/carbon-accounting-review/actions/runs/49123555075) succeeded. One registry submission was made; pending processing was not treated as publication.
 
 The release adds conditional Taiwan authority/program routing and sixteen synthetic expected-review cases. See the [source comparison and limitations](docs/TAIWAN_REVIEW_1.1.2.md). Thirty repository/static-regression tests pass; these are not model trials, legal conformity or security certification.
 

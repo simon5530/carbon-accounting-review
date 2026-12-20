@@ -75,8 +75,8 @@ class TaiwanGuidanceTests(unittest.TestCase):
         allow = json.loads((ROOT / 'skill-files.json').read_text())
         self.assertIn('references/taiwan.md', allow)
         self.assertIn('examples/taiwan-cases.json', allow)
-        self.assertEqual(len(allow), 20)
-        self.assertIn('Version: 1.1.2', (PKG / 'SKILL.md').read_text())
+        self.assertEqual(len(allow), 21)
+        self.assertIn('Version: 1.2.0', (PKG / 'SKILL.md').read_text())
         self.assertIn('## 1.1.2 — 2026-12-13', (PKG / 'CHANGELOG.md').read_text())
 
 if __name__ == '__main__':

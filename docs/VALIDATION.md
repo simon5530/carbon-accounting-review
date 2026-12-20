@@ -8,4 +8,6 @@ GitHub Actions runs only repository checks with read-only contents permission. T
 
 Version 1.1.2 adds sixteen synthetic Taiwan expected-review specifications and ten static guidance/fixture regression tests. These checks do not run a model, choose a real product PCR, recalculate a production DQR or establish Taiwan compliance. The source-review record documents full supplied-SOP page coverage and the unresolved official-PDF binary-identity limit.
 
+Candidate1.2.0 adds11 repository-only synthetic math/contract/document tests and2 public-document-scope regressions (43 total) and explicit invariant/counterexample guidance. Exact rational unit equivalence, status-model truth tables and ambiguity examples validate the stated reference models, not an agent executor or universal model behavior. [Candidate metrics and limits](REVIEW_1.2.0.md) separate entrypoint bytes from total-package bytes and analytical extraction counts from runtime speed.
+
 The bundle has no third-party runtime dependencies. Maintainer tools use Python's standard library and the separately installed ClawHub CLI for read-only registry inspection. The repository retains the existing MIT-0 license. Scanner results are recorded separately and are never called a universal security certificate.

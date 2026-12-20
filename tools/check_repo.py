@@ -44,8 +44,13 @@ def check(root=ROOT):
     if ('## Unreleased' in changelog)!=('Working-copy status:' in skill):raise ValueError('Unreleased notice/changelog mismatch')
     for path in [package/'README.md',package/'GOVERNANCE.md',package/'LICENSE']:
         if 'Simon Huang' not in path.read_text():raise ValueError('Original credit missing')
-    for p in root.rglob('*.md'):
-        if '.git' in p.parts or 'dist' in p.relative_to(root).parts:continue
+    # Only maintained public documentation: never walk private review/backups/dist.
+    documents=[root/name for name in ('README.md','SECURITY.md') if (root/name).is_file()]
+    documents += sorted((root/'docs').glob('*.md'))
+    documents += [package/name for name in expected if name.endswith('.md')]
+    for p in documents:
+        if p.is_symlink() or not p.resolve().is_relative_to(root):
+            raise ValueError('Out-of-scope documentation path')
         text=p.read_text()
         for target in re.findall(r'\[[^\]]*\]\(([^)\s]+)\)',text):
             u=urllib.parse.urlsplit(target)

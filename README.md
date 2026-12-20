@@ -22,7 +22,11 @@ Local Git is the development source of truth. GitHub mirrors reviewed commits; C
 
 GitHub main and the latest registry release need not be identical between releases. At release time, compare the **same version, Git commit, file list and SHA-256 values**. Registry-generated skill-card.md is not maintained source.
 
-## Current release status (2026-12-13)
+## Prepared candidate 1.2.0 (2026-12-20)
+
+Local source prepares a shorter entrypoint, deduplicated documentation and14 explicit invariant/counterexample contracts; see [candidate review and exact limits](docs/REVIEW_1.2.0.md). This is not a publication receipt. Existing ClawHub latest remains1.1.2 until a separately approved release and exact byte verification. Run make check, make test and python3 tools/content_metrics.py. The maintained candidate has21 text files; no new executable enters the skill package.
+
+## Last verified public release (2026-12-13)
 
 Version 1.1.2 is public on ClawHub with latest=1.1.2. All 20 maintained file SHA-256 values match immutable source commit 832c200c51fa8e3473fffd9701b0ab56cc91c0f1 at annotated tag v1.1.2; see the [verification receipt](release-manifests/1.1.2.json). GitHub source/tag were pushed, and [hosted CI](https://github.com/simon5530/carbon-accounting-review/actions/runs/49123555075) succeeded. One registry submission was made; pending processing was not treated as publication.
 
@@ -60,7 +64,7 @@ make sync validates and pushes an already committed, clean main branch. It does 
 
 ## Publish a version deliberately
 
-Follow [RELEASING.md](docs/RELEASING.md): update version and changelog, review/test, commit/tag, build an immutable allowlisted package (20 files in 1.1.2), publish manually on ClawHub, then verify registry bytes against that Git tag. New GitHub commits alone never publish a ClawHub version.
+Follow [RELEASING.md](docs/RELEASING.md): update version and changelog, review/test, commit/tag, build an immutable allowlisted package (20 files in1.1.2;21 in candidate1.2.0), publish manually on ClawHub, then verify registry bytes against that Git tag. New GitHub commits alone never publish a ClawHub version.
 
 See [release baseline](release-manifests/1.1.0.json), [validation scope](docs/VALIDATION.md), and [repository security policy](SECURITY.md).
 
